@@ -193,7 +193,7 @@ export const equipment: Equipment[] = [
       "Circuito completo de trituración primaria y secundaria con cintas transportadoras, capaz de procesar grandes volúmenes de material pétreo de forma continua.",
     useCase:
       "Producción de agregados por volumen para caminos, hormigones y obras de infraestructura.",
-    image: "/images/crushing-plant.jpeg",
+    image: "/images/crushing-plant.webp",
     alt: "Planta de trituración de AGREMAQ con cintas transportadoras y acopio de agregados",
   },
   {
@@ -203,7 +203,7 @@ export const equipment: Equipment[] = [
       "Trituradora secundaria de cono para reducir el material a granulometrías finas y uniformes, con forma cúbica adecuada para hormigones y asfaltos.",
     useCase:
       "Producción de grava 3/8”, 1/2” y 3/4” con granulometría controlada.",
-    image: "/images/screen-and-cone.jpeg",
+    image: "/images/screen-and-cone.webp",
     alt: "Trituradora de cono y zaranda vibratoria en la planta de AGREMAQ",
   },
   {
@@ -213,7 +213,7 @@ export const equipment: Equipment[] = [
       "Zarandas vibratorias de varios pisos que clasifican el material triturado en las distintas granulometrías que requiere cada proyecto.",
     useCase:
       "Clasificación precisa de agregados para cumplir especificaciones técnicas.",
-    image: "/images/vibrating-screen.jpeg",
+    image: "/images/vibrating-screen.webp",
     alt: "Zaranda vibratoria de clasificación de agregados de AGREMAQ",
   },
   {
@@ -234,7 +234,7 @@ export const equipment: Equipment[] = [
       "Palas cargadoras frontales para la alimentación de la planta, el manejo de acopios y el carguío de camiones en el despacho de material.",
     useCase:
       "Alimentación de trituradoras y carguío rápido de volquetas y camiones.",
-    image: "/images/feeding-crusher.jpeg",
+    image: "/images/feeding-crusher.webp",
     alt: "Pala cargadora alimentando la trituradora primaria en la planta de AGREMAQ",
   },
   {
@@ -255,7 +255,7 @@ export const equipment: Equipment[] = [
       "Tornillo lavador y zarandas húmedas que eliminan finos e impurezas, produciendo arena lavada y agregados limpios aptos para hormigón estructural.",
     useCase:
       "Producción de arena lavada y agregados limpios para plantas de hormigón.",
-    image: "/images/screw-washer.jpeg",
+    image: "/images/screw-washer.webp",
     alt: "Tornillo lavador de arena en la planta de AGREMAQ",
   },
 ];
@@ -393,7 +393,7 @@ export const projects: Project[] = [
       "Entregas programadas por tramos",
       "Control de granulometría durante todo el suministro",
     ],
-    image: "/images/crushing-plant-cone-view.jpeg",
+    image: "/images/crushing-plant-cone-view.webp",
     alt: "Planta de trituración y acopio de agregados para obras viales",
   },
   {
@@ -407,7 +407,7 @@ export const projects: Project[] = [
       "Arena lavada libre de impurezas",
       "Flujo de entregas coordinado con la producción de la planta",
     ],
-    image: "/images/batching-plant.jpeg",
+    image: "/images/batching-plant.webp",
     alt: "Planta dosificadora de hormigón abastecida con agregados de AGREMAQ",
   },
   {
@@ -421,7 +421,7 @@ export const projects: Project[] = [
       "Producción en sitio con operación propia",
       "Reducción significativa de costos de transporte",
     ],
-    image: "/images/mobile-screen.jpeg",
+    image: "/images/mobile-screen.webp",
     alt: "Equipo de zarandeo móvil de AGREMAQ instalado en un proyecto alejado",
   },
   {
@@ -450,7 +450,7 @@ export const projects: Project[] = [
       "Agregados para enlosetados y aceras",
       "Capacidad de respuesta para cronogramas públicos",
     ],
-    image: "/images/crushing-setup.jpeg",
+    image: "/images/crushing-setup.webp",
     alt: "Circuito de trituración de AGREMAQ produciendo material para obras municipales",
   },
 ];

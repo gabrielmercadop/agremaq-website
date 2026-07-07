@@ -14,7 +14,7 @@ export default function Footer() {
           <div>
             <Link href="/" className="flex items-center gap-3" aria-label={`${siteConfig.name} — Inicio`}>
               <Image
-                src="/images/logo/logo.png"
+                src="/images/logo/logo.webp"
                 alt={`Logo de ${siteConfig.name}`}
                 width={44}
                 height={44}

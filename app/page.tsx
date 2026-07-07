@@ -166,7 +166,7 @@ export default function HomePage() {
       {/* Banda visual con foto de planta */}
       <section className="relative h-72 sm:h-96" aria-label="Nuestra planta en operación">
         <Image
-          src="/images/crushing-circuit.jpeg"
+          src="/images/crushing-circuit.webp"
           alt="Circuito de trituración de AGREMAQ en plena operación"
           fill
           sizes="100vw"

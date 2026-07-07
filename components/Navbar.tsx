@@ -39,7 +39,7 @@ export default function Navbar() {
       >
         <Link href="/" className="flex items-center gap-3" aria-label={`${siteConfig.name} — Inicio`}>
           <Image
-            src="/images/logo/logo.png"
+            src="/images/logo/logo.webp"
             alt={`Logo de ${siteConfig.name}`}
             width={48}
             height={48}

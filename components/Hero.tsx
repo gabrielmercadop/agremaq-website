@@ -19,7 +19,7 @@ export default function Hero() {
     <section className="relative flex min-h-[92vh] items-center overflow-hidden" aria-label="Presentación">
       {/* Imagen de fondo — REEMPLAZAR por la mejor foto de la planta si se desea */}
       <Image
-        src="/images/crushing-plant-cone-view.jpeg"
+        src="/images/crushing-plant-cone-view.webp"
         alt="Planta de trituración de AGREMAQ con acopio de agregados y cintas transportadoras"
         fill
         priority

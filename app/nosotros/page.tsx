@@ -91,7 +91,7 @@ export default function NosotrosPage() {
             <div className="grid gap-4">
               <div className="relative aspect-[16/10] overflow-hidden rounded-lg">
                 <Image
-                  src="/images/crushing-plant2.jpeg"
+                  src="/images/crushing-plant2.webp"
                   alt="Planta de trituración de AGREMAQ con generador y cintas transportadoras"
                   fill
                   sizes="(min-width: 1024px) 50vw, 100vw"
@@ -101,7 +101,7 @@ export default function NosotrosPage() {
               <div className="grid grid-cols-2 gap-4">
                 <div className="relative aspect-[4/3] overflow-hidden rounded-lg">
                   <Image
-                    src="/images/feeding-crusher.jpeg"
+                    src="/images/feeding-crusher.webp"
                     alt="Pala cargadora alimentando la trituradora primaria"
                     fill
                     sizes="(min-width: 1024px) 25vw, 50vw"
@@ -110,7 +110,7 @@ export default function NosotrosPage() {
                 </div>
                 <div className="relative aspect-[4/3] overflow-hidden rounded-lg">
                   <Image
-                    src="/images/office-building.jpeg"
+                    src="/images/office-building.webp"
                     alt="Oficinas de AGREMAQ junto a la planta de producción"
                     fill
                     sizes="(min-width: 1024px) 25vw, 50vw"

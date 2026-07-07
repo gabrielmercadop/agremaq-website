@@ -16,11 +16,10 @@ agregados y suministro de materiales pétreos para proyectos viales e infraestru
 ```bash
 npm install
 npm run dev      # http://localhost:3000
-npm run build    # build de producción
-npm run start    # servir el build
+npm run build    # genera el sitio estático en out/
 ```
 
-Listo para desplegar en Vercel sin configuración adicional.
+Listo para desplegar como sitio estático subiendo la carpeta `out/`.
 
 ## Antes de publicar — datos a reemplazar
 
@@ -35,7 +34,8 @@ El formulario de contacto (`components/ContactForm.tsx`) es solo interfaz; conec
 
 ## Imágenes
 
-Las fotos viven en `public/images/`. El logo está en `public/images/logo/logo.png`.
+Las fotos optimizadas viven en `public/images/` en formato WebP. El logo está en
+`public/images/logo/logo.webp`.
 
 Los materiales no usan fotografías: sus tarjetas muestran un ícono y la granulometría.
 Los equipos o proyectos sin foto (`image: null` en `lib/site-data.ts`) muestran un panel gráfico
