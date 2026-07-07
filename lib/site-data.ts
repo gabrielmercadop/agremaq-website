@@ -26,14 +26,14 @@ export const siteConfig = {
   url: "https://www.agremaq.com", // REEMPLAZAR: dominio real
 
   // REEMPLAZAR: número de WhatsApp real (formato internacional, sin espacios ni signos)
-  whatsappNumber: "59170730441",
+  whatsappNumber: "59171730441",
   // REEMPLAZAR: teléfono visible en el sitio
-  phone: "+591 70730441",
+  phone: "+591 71730441",
   // REEMPLAZAR: correo real
   email: "agremaqltd@gmail.com",
   // REEMPLAZAR: ubicación real de la planta / oficinas
-  location: "Cochabamba, Bolivia",
-  address: "Zona industrial — Cochabamba, Bolivia", // REEMPLAZAR: dirección exacta
+  location: "Sipe Sipe, Cochabamba, Bolivia",
+  address: "Sipe Sipe, Cochabamba, Bolivia",
   hours: "Lunes a viernes: 8:00 – 18:00 · Sábados: 8:00 – 13:00", // REEMPLAZAR si corresponde
 };
 
