@@ -10,8 +10,8 @@ export default function Hero() {
   const reduceMotion = useReducedMotion();
 
   const fadeUp = (delay: number) => ({
-    initial: reduceMotion ? false : { opacity: 0, y: 28 },
-    animate: { opacity: 1, y: 0 },
+    initial: false,
+    animate: reduceMotion ? undefined : { opacity: 1, y: 0 },
     transition: { duration: 0.6, delay, ease: "easeOut" as const },
   });
 
