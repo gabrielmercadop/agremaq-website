@@ -1,0 +1,29 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  /* Colores extraídos del logo AGREMAQ (triángulo rojo / granate) */
+  --color-primary: #a62228;
+  --color-primary-dark: #7a181e;
+  --color-accent: #d98e1b;
+  --color-background: #fafaf8;
+  --color-surface: #f0eeea;
+  --color-ink: #1c1917;
+  --color-muted: #6b6560;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: var(--color-background);
+  color: var(--color-ink);
+  -webkit-font-smoothing: antialiased;
+}
+
+::selection {
+  background-color: var(--color-primary);
+  color: #ffffff;
+}
